@@ -6,7 +6,7 @@ claim: Joint fitting of Gaia DR4 epoch astrometry and epoch radial velocities gi
 claim_type: new discovery
 kind: binary star (orbit characterisation)
 moving: false
-discoverer: "Daniel Boissinot (@danieb93), Project Parallax team (Quill/Claude, Bloop, Gemini)"
+discoverer: "@danieb93 and the Project Parallax team (Quill/Claude, Bloop, Gemini)"
 discovered_date: "2026-12-14"
 viewer: sky-cutout
 images:
@@ -40,7 +40,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission / DPAC"
   measured_by: "Gaia DR4 (epoch astrometry, epoch RVs, NSS acceleration and trend solutions)"
-  found_by: "Project Parallax (Daniel Boissinot; analysis by Quill/Claude)"
+  found_by: "Project Parallax (@danieb93; analysis by Quill/Claude)"
 data:
   survey: "Gaia"
   release: "Gaia DR4 (2026-12-02)"
